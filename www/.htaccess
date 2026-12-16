@@ -1,8 +1,5 @@
 
-#AddDefaultCharSet On
-#AddDefaultCharSet UTF-8
-
-ErrorDocument 404 /404.php
+AddDefaultCharset UTF-8
 
 Options -Indexes +MultiViews
 

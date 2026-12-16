@@ -8,7 +8,7 @@
     <meta name="theme-color" content="#ffd700">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:creator" content="@ACJ">
-    <meta name="viewport" content="initial-scale=1.0,shrink-to-fit=no,width=device-width">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta property="fb:admins" content="509248955">
     <meta property="og:description" content="Conceptual website + domain name, 2013.">
     <meta property="og:image" content="https://themostexpensiveworkofart.com/apple-touch-icon.png">
@@ -37,6 +37,16 @@
         strong{color:#000;font-size:.5em}
 
         a:hover{color:gold}
+        a:focus{outline:2px solid gold;outline-offset:3px}
+        a:focus:not(:focus-visible){outline:none}
+        .price{white-space:nowrap}
+
+        @media(max-width:40em){
+            main{margin-top:1.5em;padding:clamp(16px,5vw,47px)}
+            p{font-size:clamp(1.5em,6vw,3em);line-height:1}
+            footer{font-size:clamp(1.25em,5vw,3em);padding:0 6px;overflow-wrap:break-word}
+        }
+        @media(prefers-reduced-motion:reduce){a{transition:none}}
 
         html{
             -moz-font-feature-settings:"kern" 1, "liga" 1, "dlig" 1, "clig" 1;
@@ -69,17 +79,11 @@
 
     </style>
     <script src="https://use.typekit.net/pne4yrr.js"></script>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-6227584-61"></script>
     <script>
         "use strict";
 
         try{Typekit.load();}catch(e){}
 
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-
-        gtag('config', 'UA-6227584-61');
 
     </script>
     <script type="application/ld+json">
@@ -112,12 +116,12 @@
         Is it because it is the most beautiful? Did it take the most effort to make? Did it cost the most to realize?
         No. It is the most expensive work of art because I, the artist, say it is.
         That’s right, the concept of being the most expensive work of art <em>is</em> the work of art.</p>
-    <p itemscope itemtype="http://schema.org/Offer">This work is currently priced at <strong class="price"><data itemprop="priceCurrency" value="USD">$</data><data itemprop="price" value="450300002">450,300,002</data></strong>.
+    <p itemscope itemtype="https://schema.org/Offer">This work is currently priced at <strong class="price"><data itemprop="priceCurrency" value="USD">$</data><data itemprop="price" value="450300002">450,300,002</data></strong>.
         This might seem steep—especially for an Internet artwork that is accessible worldwide—but this is a sound investment.
         At some point, some other work of art is bound to be sold for more than that,
         at which point this work of art automatically becomes more expensive (and could potentially be sold as such).</p>
 </main>
 <footer><cite><a href="https://alexanderchristiaanjacob.com/">Alexander Christiaan Jacob</a></cite>,
-    <time>2013</time></footer>
+    <time datetime="2013">2013</time></footer>
 </body>
 </html>
